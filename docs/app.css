@@ -106,3 +106,4 @@ main .ph{grid-area:auto;width:min(100vw,calc(var(--h,100dvh)/1.86));max-width:no
 .nx{top:116.4cqw;transform:translateY(-100%);text-wrap:balance}
 #p0{padding:3cqw 1cqw;row-gap:4.5cqw}#p0 .nas{width:auto;margin:0 2cqw}.jm{padding:1.6cqw 2.6cqw 1.8cqw}
 .bx.hned{animation:none}button.kc:active{transform:scale(.96)}
+.ot{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4cqw}.ot button{justify-content:center;position:relative;min-height:0;border-radius:4.4cqw;padding:1.6cqw 1cqw 2cqw}.ot .ch_[aria-pressed=true]:after{position:absolute;right:2cqw;top:1.4cqw}.tv{display:grid;justify-items:center;gap:.6cqw;line-height:1.25}.tv canvas{width:15cqw;height:15cqw}

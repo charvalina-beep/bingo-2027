@@ -1,5 +1,5 @@
 // Bez signálu se appka otevře z paměti telefonu; když signál je, bere se vždy čerstvá verze
-const SKLAD='bingo-appka-5';
+const SKLAD='bingo-appka-6';
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(SKLAD).then(c=>c.addAll(['./','app.css','app.js','data.js','nastaveni.js','pond.js','island.js','veci.js','three.min.js','bg-w.jpg','koi-w.webp','listky.webp','pismo.woff2','pismo-ext.woff2'])))});
 self.addEventListener('activate',e=>e.waitUntil(Promise.all([self.clients.claim(),caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('bingo-appka-')&&x!=SKLAD).map(x=>caches.delete(x))))])));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;
